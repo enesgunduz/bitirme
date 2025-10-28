@@ -1,0 +1,31 @@
+# Dataset (extracted archive)
+tsl_dataset/
+
+# Dataset archives
+*.zip
+
+# Training outputs / runs
+/runs/
+runs/**
+
+# Saved models
+*.h5
+*.keras
+
+# Plots and large artifacts
+runs/*.png
+
+# Python environment / caches
+__pycache__/
+*.py[cod]
+.Python
+env/
+venv/
+.venv/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
